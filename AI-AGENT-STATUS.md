@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-live-iso
 - **Description:** (no description)
-- **Implementation:** Rust crate — 1 source file(s), ~148 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~171 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-live-iso (2026-12-11)
 - **Working tree:** clean
 
 ## Connection status
