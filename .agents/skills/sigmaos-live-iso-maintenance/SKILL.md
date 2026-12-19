@@ -1,6 +1,6 @@
 ---
 name: sigmaos-live-iso-maintenance
-description: Maintain SigmaOS-live-iso (system): Maintain SigmaOS-live-iso implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-live-iso (system): Maintain SigmaOS-live-iso implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-live-iso Maintenance & Parity Skill
