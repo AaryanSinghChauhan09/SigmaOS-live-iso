@@ -56,6 +56,23 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Replace `$comp` template placeholders in `wiki/` and sync to the SigmaOS GitHub Wiki.
 
+### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
+
+The Debian-edition ISO is built by `SigmaOS-ISO` (`iso/debian-live/`
+live-build profile, trixie snapshot pin, d-i preseed). This component's role
+on that path:
+
+- [ ] Clarify scope vs `SigmaOS-ISO`: either own the Debian live-image
+      *profile contents* (package lists, hooks, branding) consumed by
+      live-build, or document it as superseded/archived to avoid drift.
+- [ ] If kept: mirror the Debian live-build config surface —
+      `package-lists/`, `hooks/`, `includes.chroot/`, preseed wiring —
+      and keep it in sync with `SigmaOS-ISO/iso/debian-live/` via tests.
+- [ ] QEMU boot + unattended-install smoke coverage for any artifact this
+      repo produces (same gate as `SigmaOS-ISO`'s e2e job).
+- [ ] Reproducible-build hygiene: SOURCE_DATE_EPOCH, snapshot pinning,
+      no host-mutable state in image assembly.
+
 ### 4.2 Architecture & Feature Roadmap (Package Management, Build Systems & ISO/Installer)
 
 1. Implement atomic, lockfile-guarded transactions with pre/post-transaction hooks and rollback snapshots (pacman/Nix pattern).
