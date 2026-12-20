@@ -1,5 +1,6 @@
 [component]
 name = "SigmaOS-live-iso"
+description = "Bootable ISO image builder and QEMU smoke test runner"
 version = "0.1.0"
 maturity = "alpha"
 tier = 4
