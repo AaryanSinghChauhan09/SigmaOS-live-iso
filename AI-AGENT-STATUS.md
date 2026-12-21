@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-live-iso
-- **Description:** (no description)
+- **Description:** Bootable ISO image builder and QEMU smoke test runner
 - **Implementation:** Rust crate — 2 source file(s), ~204 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: fix AGENTS.md title (was SigmaOS-abs) (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
