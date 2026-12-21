@@ -58,7 +58,7 @@ Architectural and reliability patterns inspired by mature open-source components
 
 ### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
 
-The Debian-edition ISO is built by `SigmaOS-ISO` (`iso/debian-live/`
+The Debian-edition ISO is built by `SigmaOS-ISO` (`SigmaOS-ISO/iso/debian-live/`
 live-build profile, trixie snapshot pin, d-i preseed). This component's role
 on that path:
 
