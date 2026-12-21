@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-live-iso
 - **Description:** Bootable ISO image builder and QEMU smoke test runner
-- **Implementation:** Rust crate — 2 source file(s), ~204 LOC
+- **Implementation:** Rust — 3 source file(s), ~221 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
