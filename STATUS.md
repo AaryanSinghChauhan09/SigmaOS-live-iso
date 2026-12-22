@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Live ISO Generation & Media Creation
+- **Description:** Bootable ISO image builder and QEMU smoke test runner
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-live-iso` · Version `0.1.0` · Kind `release_tool` · Category `DevOps`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
