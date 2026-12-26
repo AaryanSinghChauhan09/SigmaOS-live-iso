@@ -1,8 +1,8 @@
 # SigmaOS-live-iso
 
 - **Description:** Bootable ISO image builder and QEMU smoke test runner
-- **Language:** Rust · **Maturity:** Consolidated
-- **Implementation:** Rust crate — 2 source file(s), ~204 non-empty LOC
+- **Language:** rust · **Maturity:** Consolidated
+- **Implementation:** Rust crate — 1 source file(s), ~148 non-empty LOC
 - **Tests:** `tests/` present
 
 ## Status
